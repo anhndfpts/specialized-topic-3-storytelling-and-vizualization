@@ -1,0 +1,9 @@
+method,n_clusters,n_noise,silhouette,davies_bouldin,calinski_harabasz
+KMeans,10,0,0.1394,1.877,113.2043
+Agglomerative_Ward,10,0,0.1253,1.9672,105.8252
+Agglomerative_Comp,10,0,0.3857,0.6865,38.1765
+Agglomerative_Avg,10,0,0.5317,0.4405,29.0101
+GMM_Full,10,0,0.1028,2.4244,91.7738
+GMM_Tied,10,0,0.1319,1.844,109.3084
+Spectral_RBF,2,0,0.6292,0.2706,11.873
+DBSCAN,2,1731,0.6299,0.5471,166.6
